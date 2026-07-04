@@ -1,0 +1,4 @@
+aiohttp>=3.9
+pygobject>=3.42
+python-xlib>=0.33
+pycryptodome>=3.20

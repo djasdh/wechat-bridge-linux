@@ -1,0 +1,22 @@
+# wechat-bridge-linux 配置示例
+# 复制到 ~/.config/wechat-bridge-linux/config.yaml
+
+# Bridge 服务地址
+host: "127.0.0.1"
+port: 18400
+
+# Xvfb 虚拟显示器
+xvfb_display: ":99"
+xvfb_resolution: "1280x720"
+
+# 微信可执行文件路径
+wechat_bin: "/opt/wechat/wechat"
+
+# DB 监听间隔（秒）
+db_poll_interval: 0.5
+
+# AT-SPI2 应用名
+atspi_app_name: "wechat"
+
+# 日志级别: DEBUG / INFO / WARNING / ERROR
+log_level: "INFO"
